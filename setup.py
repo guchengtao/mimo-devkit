@@ -12,7 +12,7 @@ setup(
     description="Xiaomi MiMo V2.5 developer toolkit — SDK, Code Review Agent, and Bench",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/YOUR_USERNAME/mimo-devkit",
+    url="https://github.com/guchengtao/mimo-devkit",
     packages=find_packages(),
     python_requires=">=3.10",
     install_requires=[

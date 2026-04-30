@@ -52,7 +52,7 @@ mimo-devkit/
 #### 安装
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/mimo-devkit.git
+git clone https://github.com/guchengtao/mimo-devkit.git
 cd mimo-devkit
 pip install -e .
 ```
@@ -176,7 +176,7 @@ MiMo DevKit is a developer toolkit for [Xiaomi MiMo V2.5](https://mimo.xiaomi.co
 ### Quick Start
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/mimo-devkit.git
+git clone https://github.com/guchengtao/mimo-devkit.git
 cd mimo-devkit
 pip install -e .
 
